@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9",
-  "notes": "Recherche de la commande de veille : l'app essaie quelques commandes, reconnaît celle qui endort la caméra et l'utilise ensuite avec « Mettre en veille ».",
-  "file": "NanoREC-0.9.apk",
-  "size": 2309664,
-  "sha256": "bc19b58f4b2679804f39cc30b33fa3607d2214bcf09d6fe4a65c22404bef5a45"
+  "versionCode": 12,
+  "versionName": "1.0",
+  "notes": "« Mettre en veille » est immédiat : la bonne commande Bluetooth a été trouvée sur ta Nano. Les essais sont retirés.",
+  "file": "NanoREC-1.0.apk",
+  "size": 2291272,
+  "sha256": "4c3486b423457081221eb512877de5a872de13e24c81861bbe70d8eca7495ed9"
 }
