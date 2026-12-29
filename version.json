@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "notes": "Les mises à jour viennent maintenant du dépôt dédié à Nano REC.",
-  "file": "NanoREC-0.3.apk",
-  "size": 2230160,
-  "sha256": "06ddf1f874e55f38b4c9b2fa3ebac49cb9c75ea36b91b10781deadf95b44ab10"
+  "versionCode": 4,
+  "versionName": "0.4",
+  "notes": "Nouvelles couleurs : une teinte par état, le rouge plein écran seulement quand ça filme.",
+  "file": "NanoREC-0.4.apk",
+  "size": 2233292,
+  "sha256": "17abc4ec6af9928cf33dab94ac2bbef29e6859f9eb7cfe6635baf6d74eeedcce"
 }
