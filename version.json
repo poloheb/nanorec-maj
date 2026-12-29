@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.8",
-  "notes": "Bouton Éteindre : le téléphone dit « Shut Down » à la caméra, puis vérifie qu'elle s'est endormie. Active la commande vocale sur la caméra.",
-  "file": "NanoREC-0.8.apk",
-  "size": 2300796,
-  "sha256": "2ba66c3483e7dc9eedd54aa62b93954d72927a4700f270e69ac1c2b19842153a"
+  "versionCode": 10,
+  "versionName": "0.8.1",
+  "notes": "Bouton « Mettre en veille » sans la voix : l'app libère la caméra, qui s'endort après son délai d'inactivité, et t'affiche quand c'est fait.",
+  "file": "NanoREC-0.8.1.apk",
+  "size": 2290560,
+  "sha256": "d81e80de67db1cda8c5d60e6a36fc304eb6e5832dde52308e855a89045558dbc"
 }
