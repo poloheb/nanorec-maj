@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "notes": "Réglages calés sur ce que ta Nano annonce (angle de vue, stabilisation, couleur), et relevé plus complet pour la batterie de l'écran.",
-  "file": "NanoREC-0.6.apk",
-  "size": 2285100,
-  "sha256": "e4b5ae1463644de8e24020b19c583028d5c0ac43541bfd74454e7708911c2ea1"
+  "versionCode": 7,
+  "versionName": "0.7",
+  "notes": "Indique si le module écran est clipsé (la caméra ne transmet pas son niveau de batterie). ISO maximum calé sur ta Nano, de 800 à 12800.",
+  "file": "NanoREC-0.7.apk",
+  "size": 2285396,
+  "sha256": "fe0bd4c6ab34e92b6d067306d2606619dcdc4d168e41a1798856419580af3666"
 }
