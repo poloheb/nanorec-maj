@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "notes": "Indique si le module écran est clipsé (la caméra ne transmet pas son niveau de batterie). ISO maximum calé sur ta Nano, de 800 à 12800.",
-  "file": "NanoREC-0.7.apk",
-  "size": 2285396,
-  "sha256": "fe0bd4c6ab34e92b6d067306d2606619dcdc4d168e41a1798856419580af3666"
+  "versionCode": 8,
+  "versionName": "0.7.1",
+  "notes": "Couleur « Normal 10 bits » confirmée. Indique si le module écran est clipsé (la caméra ne transmet pas son niveau). ISO maximum calé sur ta Nano, de 800 à 12800.",
+  "file": "NanoREC-0.7.1.apk",
+  "size": 2285400,
+  "sha256": "f91d7b8acbd5ff09bbb2406447d0bfa0eba80fe896b8aca26eb15f57879e814b"
 }
