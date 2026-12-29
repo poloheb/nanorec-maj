@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "notes": "Nouvelles couleurs : une teinte par état, le rouge plein écran seulement quand ça filme.",
-  "file": "NanoREC-0.4.apk",
-  "size": 2233292,
-  "sha256": "17abc4ec6af9928cf33dab94ac2bbef29e6859f9eb7cfe6635baf6d74eeedcce"
+  "versionCode": 5,
+  "versionName": "0.5",
+  "notes": "Modes (vidéo, photo, SuperNight, ralenti…) et réglages de capture depuis l'app, déclencheur photo. Touche « Batterie écran » pour m'aider à trouver son pourcentage.",
+  "file": "NanoREC-0.5.apk",
+  "size": 2277608,
+  "sha256": "ab9d90d83a32890d897f50b6ec9531d68bdcd880a019281ed376345402f8d511"
 }
