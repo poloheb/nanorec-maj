@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0",
-  "notes": "« Mettre en veille » est immédiat : la bonne commande Bluetooth a été trouvée sur ta Nano. Les essais sont retirés.",
-  "file": "NanoREC-1.0.apk",
-  "size": 2291272,
-  "sha256": "4c3486b423457081221eb512877de5a872de13e24c81861bbe70d8eca7495ed9"
+  "versionCode": 13,
+  "versionName": "1.1",
+  "notes": "Deux presets dans les réglages : « Soleil » (EV −1/3, ISO 100–800) et « Temps gris » (EV 0, ISO 100–1600). En 4K 4:3 à 50 i/s, D-Log M, 5500 K, RockSteady.",
+  "file": "NanoREC-1.1.apk",
+  "size": 2300960,
+  "sha256": "fc007351ac0932ce5fd7a272ae96c55b23b4767ef8a2be5ea5e6e6989fcaea4f"
 }
